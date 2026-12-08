@@ -108,11 +108,7 @@ int main(){
 			currentWidth,
 			currentHeight
 		};
-
-		// okay... this is the normal move function. 
-		// normal as in, linear. nothign special.
-		// the plan is to make it such that the motion changes
-		// every 2 seconds or so.
+		
 		red_test.move();
 		brown_test.move();
 		black_test.move();
